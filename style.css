@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+}
+body{
+  background-color: antiquewhite;
+}
+.wrapper{
+   
+    max-inline-size: 500px;
+    margin-inline: auto;
+    text-align: center;
+    padding-bottom: 40px;
+   
+    border-radius: 10px;
+    
+}
+.button{
+    width: 70px;
+    height: 70px;
+    border-radius: 5px;
+    font-size: 30px;
+  
+}
+.button:hover{
+    background-color: rgb(255, 254, 254);
+}
+.reset{
+    width: 70px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: bisque;
+}
